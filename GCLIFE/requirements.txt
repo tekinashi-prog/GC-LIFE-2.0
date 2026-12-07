@@ -1,0 +1,2 @@
+# Core analysis uses only the Python standard library.
+# For optional charts, run: python -m pip install ".[plots]"

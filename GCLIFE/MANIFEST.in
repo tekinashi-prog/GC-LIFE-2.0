@@ -1,0 +1,2 @@
+include demo.py requirements.txt
+recursive-include tests *.py
